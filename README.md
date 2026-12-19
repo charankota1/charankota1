@@ -95,7 +95,7 @@
 </tr>
 <tr>
 <td colspan="2" align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=charankota1&theme=react-dark&bg_color=0F172A&color=0EA5E9&line=14B8A6&point=14B8A6&area=true&hide_border=true" alt="Contribution Graph" width="100%" />
+  <img src="https://ghchart.rshah.org/0EA5E9/charankota1" alt="Contribution Graph" width="100%" />
 </td>
 </tr>
 </table>
